@@ -1,4 +1,12 @@
 {
+  "0.1.8": {
+    "en": [
+      "TShock options you turn off go back to off: server-side characters and required accounts no longer stay on after disabling them"
+    ],
+    "es": [
+      "Las opciones de TShock que desactivas vuelven a quedar apagadas: los personajes en el servidor y la cuenta obligatoria ya no siguen activos después de quitarlos"
+    ]
+  },
   "0.1.7": {
     "en": [
       "Console bridge works with any server: it no longer joins the server to check it first, so servers with name rules or plugins don't block it",
