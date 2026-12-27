@@ -94,8 +94,8 @@ public static class TShockConfig
         sscRoot["Settings"] = ssc;
 
         foreach (var option in TShockOptions.All)
-            if (settings.TShockOverrides.TryGetValue(option.Id, out var raw))
-                (option.IsSsc ? ssc : values)[option.Key] = JsonNode.Parse(raw);
+            if (Effective(settings, option) is { } value)
+                (option.IsSsc ? ssc : values)[option.Key] = value;
 
         File.WriteAllText(Path.Combine(directory, "motd.txt"), settings.WelcomeMessage ?? Welcome.Default);
         File.WriteAllText(Path.Combine(directory, "rules.txt"), "");
